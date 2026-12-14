@@ -1,0 +1,32 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="Current" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <Compile Update="Controls\Shared\UC_Announcement.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Update="Controls\Shared\UC_Calendar.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Update="Controls\Shared\UC_Dashboard.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Update="Controls\SuperAdmin\UC_History.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Update="Controls\SuperAdmin\UC_StudentAcc.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Update="Forms\LogInForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Forms\LogOut.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Controls\SuperAdmin\UC_AdminAcc.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Update="Forms\WelcomeForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+  </ItemGroup>
+</Project>

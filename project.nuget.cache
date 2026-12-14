@@ -1,0 +1,12 @@
+{
+  "version": 2,
+  "dgSpecHash": "hoHvZuy2tUw=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\mary\\source\\repos\\EDP_FINAL PROJECT\\EDP_FINAL PROJECT\\EDP_FINAL PROJECT\\EDP_FINAL PROJECT.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\mary\\.nuget\\packages\\microsoft.extensions.dependencyinjection.abstractions\\10.0.15\\microsoft.extensions.dependencyinjection.abstractions.10.0.15.nupkg.sha512",
+    "C:\\Users\\mary\\.nuget\\packages\\microsoft.extensions.logging.abstractions\\10.0.15\\microsoft.extensions.logging.abstractions.10.0.15.nupkg.sha512",
+    "C:\\Users\\mary\\.nuget\\packages\\mysqlconnector\\3.0.0\\mysqlconnector.3.0.0.nupkg.sha512"
+  ],
+  "logs": []
+}

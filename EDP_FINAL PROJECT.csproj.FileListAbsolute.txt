@@ -1,0 +1,57 @@
+C:\Users\mary\source\repos\EDP_FINAL PROJECT\EDP_FINAL PROJECT\bin\Debug\net10.0-windows\EDP_FINAL PROJECT.exe
+C:\Users\mary\source\repos\EDP_FINAL PROJECT\EDP_FINAL PROJECT\bin\Debug\net10.0-windows\EDP_FINAL PROJECT.deps.json
+C:\Users\mary\source\repos\EDP_FINAL PROJECT\EDP_FINAL PROJECT\bin\Debug\net10.0-windows\EDP_FINAL PROJECT.runtimeconfig.json
+C:\Users\mary\source\repos\EDP_FINAL PROJECT\EDP_FINAL PROJECT\bin\Debug\net10.0-windows\EDP_FINAL PROJECT.dll
+C:\Users\mary\source\repos\EDP_FINAL PROJECT\EDP_FINAL PROJECT\bin\Debug\net10.0-windows\EDP_FINAL PROJECT.pdb
+C:\Users\mary\source\repos\EDP_FINAL PROJECT\EDP_FINAL PROJECT\obj\Debug\net10.0-windows\EDP_FINAL_PROJECT.LogInForm.resources
+C:\Users\mary\source\repos\EDP_FINAL PROJECT\EDP_FINAL PROJECT\obj\Debug\net10.0-windows\EDP_FINAL_PROJECT.Properties.Resources.resources
+C:\Users\mary\source\repos\EDP_FINAL PROJECT\EDP_FINAL PROJECT\obj\Debug\net10.0-windows\EDP_FINAL_PROJECT.UC_AdminAcc.resources
+C:\Users\mary\source\repos\EDP_FINAL PROJECT\EDP_FINAL PROJECT\obj\Debug\net10.0-windows\EDP_FINAL_PROJECT.UC_Announcement.resources
+C:\Users\mary\source\repos\EDP_FINAL PROJECT\EDP_FINAL PROJECT\obj\Debug\net10.0-windows\EDP_FINAL_PROJECT.UC_Calendar.resources
+C:\Users\mary\source\repos\EDP_FINAL PROJECT\EDP_FINAL PROJECT\obj\Debug\net10.0-windows\EDP_FINAL_PROJECT.UC_Dashboard.resources
+C:\Users\mary\source\repos\EDP_FINAL PROJECT\EDP_FINAL PROJECT\obj\Debug\net10.0-windows\EDP_FINAL_PROJECT.UC_History.resources
+C:\Users\mary\source\repos\EDP_FINAL PROJECT\EDP_FINAL PROJECT\obj\Debug\net10.0-windows\EDP_FINAL_PROJECT.UC_StudentAcc.resources
+C:\Users\mary\source\repos\EDP_FINAL PROJECT\EDP_FINAL PROJECT\obj\Debug\net10.0-windows\EDP_FINAL_PROJECT.WelcomeForm.resources
+C:\Users\mary\source\repos\EDP_FINAL PROJECT\EDP_FINAL PROJECT\obj\Debug\net10.0-windows\EDP_FINAL PROJECT.csproj.GenerateResource.cache
+C:\Users\mary\source\repos\EDP_FINAL PROJECT\EDP_FINAL PROJECT\obj\Debug\net10.0-windows\EDP_FINAL PROJECT.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\mary\source\repos\EDP_FINAL PROJECT\EDP_FINAL PROJECT\obj\Debug\net10.0-windows\EDP_FINAL PROJECT.AssemblyInfoInputs.cache
+C:\Users\mary\source\repos\EDP_FINAL PROJECT\EDP_FINAL PROJECT\obj\Debug\net10.0-windows\EDP_FINAL PROJECT.AssemblyInfo.cs
+C:\Users\mary\source\repos\EDP_FINAL PROJECT\EDP_FINAL PROJECT\obj\Debug\net10.0-windows\EDP_FINAL PROJECT.csproj.CoreCompileInputs.cache
+C:\Users\mary\source\repos\EDP_FINAL PROJECT\EDP_FINAL PROJECT\obj\Debug\net10.0-windows\EDP_FINAL PROJECT.dll
+C:\Users\mary\source\repos\EDP_FINAL PROJECT\EDP_FINAL PROJECT\obj\Debug\net10.0-windows\refint\EDP_FINAL PROJECT.dll
+C:\Users\mary\source\repos\EDP_FINAL PROJECT\EDP_FINAL PROJECT\obj\Debug\net10.0-windows\EDP_FINAL PROJECT.pdb
+C:\Users\mary\source\repos\EDP_FINAL PROJECT\EDP_FINAL PROJECT\obj\Debug\net10.0-windows\EDP_FINAL PROJECT.genruntimeconfig.cache
+C:\Users\mary\source\repos\EDP_FINAL PROJECT\EDP_FINAL PROJECT\obj\Debug\net10.0-windows\ref\EDP_FINAL PROJECT.dll
+C:\Users\mary\source\repos\EDP_FINAL PROJECT\EDP_FINAL PROJECT\obj\Debug\net10.0-windows\EDP_FINA.BF233D39.Up2Date
+C:\Users\mary\source\repos\EDP_FINAL PROJECT\EDP_FINAL PROJECT\obj\Debug\net10.0-windows\EDP_FINAL_PROJECT.LogOut.resources
+C:\Users\mary\source\repos\EDP_FINAL PROJECT\EDP_FINAL PROJECT\EDP_FINAL PROJECT\bin\Debug\net10.0-windows\EDP_FINAL PROJECT.exe
+C:\Users\mary\source\repos\EDP_FINAL PROJECT\EDP_FINAL PROJECT\EDP_FINAL PROJECT\bin\Debug\net10.0-windows\EDP_FINAL PROJECT.deps.json
+C:\Users\mary\source\repos\EDP_FINAL PROJECT\EDP_FINAL PROJECT\EDP_FINAL PROJECT\bin\Debug\net10.0-windows\EDP_FINAL PROJECT.runtimeconfig.json
+C:\Users\mary\source\repos\EDP_FINAL PROJECT\EDP_FINAL PROJECT\EDP_FINAL PROJECT\bin\Debug\net10.0-windows\EDP_FINAL PROJECT.dll
+C:\Users\mary\source\repos\EDP_FINAL PROJECT\EDP_FINAL PROJECT\EDP_FINAL PROJECT\bin\Debug\net10.0-windows\EDP_FINAL PROJECT.pdb
+C:\Users\mary\source\repos\EDP_FINAL PROJECT\EDP_FINAL PROJECT\EDP_FINAL PROJECT\obj\Debug\net10.0-windows\EDP_FINAL_PROJECT.LogInForm.resources
+C:\Users\mary\source\repos\EDP_FINAL PROJECT\EDP_FINAL PROJECT\EDP_FINAL PROJECT\obj\Debug\net10.0-windows\EDP_FINAL_PROJECT.LogOut.resources
+C:\Users\mary\source\repos\EDP_FINAL PROJECT\EDP_FINAL PROJECT\EDP_FINAL PROJECT\obj\Debug\net10.0-windows\EDP_FINAL_PROJECT.Properties.Resources.resources
+C:\Users\mary\source\repos\EDP_FINAL PROJECT\EDP_FINAL PROJECT\EDP_FINAL PROJECT\obj\Debug\net10.0-windows\EDP_FINAL_PROJECT.UC_AdminAcc.resources
+C:\Users\mary\source\repos\EDP_FINAL PROJECT\EDP_FINAL PROJECT\EDP_FINAL PROJECT\obj\Debug\net10.0-windows\EDP_FINAL_PROJECT.UC_Announcement.resources
+C:\Users\mary\source\repos\EDP_FINAL PROJECT\EDP_FINAL PROJECT\EDP_FINAL PROJECT\obj\Debug\net10.0-windows\EDP_FINAL_PROJECT.UC_Calendar.resources
+C:\Users\mary\source\repos\EDP_FINAL PROJECT\EDP_FINAL PROJECT\EDP_FINAL PROJECT\obj\Debug\net10.0-windows\EDP_FINAL_PROJECT.UC_Dashboard.resources
+C:\Users\mary\source\repos\EDP_FINAL PROJECT\EDP_FINAL PROJECT\EDP_FINAL PROJECT\obj\Debug\net10.0-windows\EDP_FINAL_PROJECT.UC_History.resources
+C:\Users\mary\source\repos\EDP_FINAL PROJECT\EDP_FINAL PROJECT\EDP_FINAL PROJECT\obj\Debug\net10.0-windows\EDP_FINAL_PROJECT.UC_StudentAcc.resources
+C:\Users\mary\source\repos\EDP_FINAL PROJECT\EDP_FINAL PROJECT\EDP_FINAL PROJECT\obj\Debug\net10.0-windows\EDP_FINAL_PROJECT.WelcomeForm.resources
+C:\Users\mary\source\repos\EDP_FINAL PROJECT\EDP_FINAL PROJECT\EDP_FINAL PROJECT\obj\Debug\net10.0-windows\EDP_FINAL PROJECT.csproj.GenerateResource.cache
+C:\Users\mary\source\repos\EDP_FINAL PROJECT\EDP_FINAL PROJECT\EDP_FINAL PROJECT\obj\Debug\net10.0-windows\EDP_FINAL PROJECT.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\mary\source\repos\EDP_FINAL PROJECT\EDP_FINAL PROJECT\EDP_FINAL PROJECT\obj\Debug\net10.0-windows\EDP_FINAL PROJECT.AssemblyInfoInputs.cache
+C:\Users\mary\source\repos\EDP_FINAL PROJECT\EDP_FINAL PROJECT\EDP_FINAL PROJECT\obj\Debug\net10.0-windows\EDP_FINAL PROJECT.AssemblyInfo.cs
+C:\Users\mary\source\repos\EDP_FINAL PROJECT\EDP_FINAL PROJECT\EDP_FINAL PROJECT\obj\Debug\net10.0-windows\EDP_FINAL PROJECT.csproj.CoreCompileInputs.cache
+C:\Users\mary\source\repos\EDP_FINAL PROJECT\EDP_FINAL PROJECT\EDP_FINAL PROJECT\obj\Debug\net10.0-windows\EDP_FINAL PROJECT.dll
+C:\Users\mary\source\repos\EDP_FINAL PROJECT\EDP_FINAL PROJECT\EDP_FINAL PROJECT\obj\Debug\net10.0-windows\refint\EDP_FINAL PROJECT.dll
+C:\Users\mary\source\repos\EDP_FINAL PROJECT\EDP_FINAL PROJECT\EDP_FINAL PROJECT\obj\Debug\net10.0-windows\EDP_FINAL PROJECT.pdb
+C:\Users\mary\source\repos\EDP_FINAL PROJECT\EDP_FINAL PROJECT\EDP_FINAL PROJECT\obj\Debug\net10.0-windows\EDP_FINAL PROJECT.genruntimeconfig.cache
+C:\Users\mary\source\repos\EDP_FINAL PROJECT\EDP_FINAL PROJECT\EDP_FINAL PROJECT\obj\Debug\net10.0-windows\ref\EDP_FINAL PROJECT.dll
+C:\Users\mary\source\repos\EDP_FINAL PROJECT\EDP_FINAL PROJECT\EDP_FINAL PROJECT\obj\Debug\net10.0-windows\EDP_FINA.BF233D39.Up2Date
+C:\Users\mary\source\repos\EDP_FINAL PROJECT\EDP_FINAL PROJECT\EDP_FINAL PROJECT\bin\Debug\net10.0-windows\EDP_FINAL PROJECT.runtimeconfig.dev.json
+C:\Users\mary\source\repos\EDP_FINAL PROJECT\EDP_FINAL PROJECT\EDP_FINAL PROJECT\bin\Debug\net10.0-windows\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+C:\Users\mary\source\repos\EDP_FINAL PROJECT\EDP_FINAL PROJECT\EDP_FINAL PROJECT\bin\Debug\net10.0-windows\Microsoft.Extensions.Logging.Abstractions.dll
+C:\Users\mary\source\repos\EDP_FINAL PROJECT\EDP_FINAL PROJECT\EDP_FINAL PROJECT\bin\Debug\net10.0-windows\MySqlConnector.dll
+C:\Users\mary\source\repos\EDP_FINAL PROJECT\EDP_FINAL PROJECT\EDP_FINAL PROJECT\obj\Debug\net10.0-windows\EDP_FINAL PROJECT.csproj.AssemblyReference.cache

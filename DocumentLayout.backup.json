@@ -1,0 +1,526 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\mary\\source\\repos\\EDP_FINAL PROJECT\\EDP_FINAL PROJECT\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{EF1F9F14-3313-09F8-E60E-3A72CA13DEBE}|EDP_FINAL PROJECT\\EDP_FINAL PROJECT.csproj|C:\\Users\\mary\\source\\repos\\EDP_FINAL PROJECT\\EDP_FINAL PROJECT\\edp_final project\\forms\\loginform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{EF1F9F14-3313-09F8-E60E-3A72CA13DEBE}|EDP_FINAL PROJECT\\EDP_FINAL PROJECT.csproj|solutionrelative:edp_final project\\forms\\loginform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EF1F9F14-3313-09F8-E60E-3A72CA13DEBE}|EDP_FINAL PROJECT\\EDP_FINAL PROJECT.csproj|c:\\users\\mary\\source\\repos\\edp_final project\\edp_final project\\edp_final project\\forms\\loginform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EF1F9F14-3313-09F8-E60E-3A72CA13DEBE}|EDP_FINAL PROJECT\\EDP_FINAL PROJECT.csproj|solutionrelative:edp_final project\\forms\\loginform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EF1F9F14-3313-09F8-E60E-3A72CA13DEBE}|EDP_FINAL PROJECT\\EDP_FINAL PROJECT.csproj|C:\\Users\\mary\\source\\repos\\EDP_FINAL PROJECT\\EDP_FINAL PROJECT\\edp_final project\\forms\\welcomeform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{EF1F9F14-3313-09F8-E60E-3A72CA13DEBE}|EDP_FINAL PROJECT\\EDP_FINAL PROJECT.csproj|solutionrelative:edp_final project\\forms\\welcomeform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EF1F9F14-3313-09F8-E60E-3A72CA13DEBE}|EDP_FINAL PROJECT\\EDP_FINAL PROJECT.csproj|C:\\Users\\mary\\source\\repos\\EDP_FINAL PROJECT\\EDP_FINAL PROJECT\\edp_final project\\controls\\superadmin\\uc_adminacc.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{EF1F9F14-3313-09F8-E60E-3A72CA13DEBE}|EDP_FINAL PROJECT\\EDP_FINAL PROJECT.csproj|solutionrelative:edp_final project\\controls\\superadmin\\uc_adminacc.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EF1F9F14-3313-09F8-E60E-3A72CA13DEBE}|EDP_FINAL PROJECT\\EDP_FINAL PROJECT.csproj|c:\\users\\mary\\source\\repos\\edp_final project\\edp_final project\\edp_final project\\controls\\superadmin\\uc_adminacc.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EF1F9F14-3313-09F8-E60E-3A72CA13DEBE}|EDP_FINAL PROJECT\\EDP_FINAL PROJECT.csproj|solutionrelative:edp_final project\\controls\\superadmin\\uc_adminacc.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EF1F9F14-3313-09F8-E60E-3A72CA13DEBE}|EDP_FINAL PROJECT\\EDP_FINAL PROJECT.csproj|C:\\Users\\mary\\source\\repos\\EDP_FINAL PROJECT\\EDP_FINAL PROJECT\\edp_final project\\controls\\shared\\uc_calendar.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{EF1F9F14-3313-09F8-E60E-3A72CA13DEBE}|EDP_FINAL PROJECT\\EDP_FINAL PROJECT.csproj|solutionrelative:edp_final project\\controls\\shared\\uc_calendar.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EF1F9F14-3313-09F8-E60E-3A72CA13DEBE}|EDP_FINAL PROJECT\\EDP_FINAL PROJECT.csproj|C:\\Users\\mary\\source\\repos\\EDP_FINAL PROJECT\\EDP_FINAL PROJECT\\edp_final project\\controls\\superadmin\\uc_studentacc.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{EF1F9F14-3313-09F8-E60E-3A72CA13DEBE}|EDP_FINAL PROJECT\\EDP_FINAL PROJECT.csproj|solutionrelative:edp_final project\\controls\\superadmin\\uc_studentacc.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EF1F9F14-3313-09F8-E60E-3A72CA13DEBE}|EDP_FINAL PROJECT\\EDP_FINAL PROJECT.csproj|C:\\Users\\mary\\source\\repos\\EDP_FINAL PROJECT\\EDP_FINAL PROJECT\\edp_final project\\controls\\shared\\uc_dashboard.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{EF1F9F14-3313-09F8-E60E-3A72CA13DEBE}|EDP_FINAL PROJECT\\EDP_FINAL PROJECT.csproj|solutionrelative:edp_final project\\controls\\shared\\uc_dashboard.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EF1F9F14-3313-09F8-E60E-3A72CA13DEBE}|EDP_FINAL PROJECT\\EDP_FINAL PROJECT.csproj|C:\\Users\\mary\\source\\repos\\EDP_FINAL PROJECT\\EDP_FINAL PROJECT\\edp_final project\\controls\\shared\\uc_announcement.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{EF1F9F14-3313-09F8-E60E-3A72CA13DEBE}|EDP_FINAL PROJECT\\EDP_FINAL PROJECT.csproj|solutionrelative:edp_final project\\controls\\shared\\uc_announcement.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EF1F9F14-3313-09F8-E60E-3A72CA13DEBE}|EDP_FINAL PROJECT\\EDP_FINAL PROJECT.csproj|C:\\Users\\mary\\source\\repos\\EDP_FINAL PROJECT\\EDP_FINAL PROJECT\\edp_final project\\controls\\superadmin\\uc_history.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{EF1F9F14-3313-09F8-E60E-3A72CA13DEBE}|EDP_FINAL PROJECT\\EDP_FINAL PROJECT.csproj|solutionrelative:edp_final project\\controls\\superadmin\\uc_history.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EF1F9F14-3313-09F8-E60E-3A72CA13DEBE}|EDP_FINAL PROJECT\\EDP_FINAL PROJECT.csproj|c:\\users\\mary\\source\\repos\\edp_final project\\edp_final project\\edp_final project\\models\\historylog.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EF1F9F14-3313-09F8-E60E-3A72CA13DEBE}|EDP_FINAL PROJECT\\EDP_FINAL PROJECT.csproj|solutionrelative:edp_final project\\models\\historylog.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EF1F9F14-3313-09F8-E60E-3A72CA13DEBE}|EDP_FINAL PROJECT\\EDP_FINAL PROJECT.csproj|c:\\users\\mary\\source\\repos\\edp_final project\\edp_final project\\edp_final project\\models\\events.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EF1F9F14-3313-09F8-E60E-3A72CA13DEBE}|EDP_FINAL PROJECT\\EDP_FINAL PROJECT.csproj|solutionrelative:edp_final project\\models\\events.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EF1F9F14-3313-09F8-E60E-3A72CA13DEBE}|EDP_FINAL PROJECT\\EDP_FINAL PROJECT.csproj|c:\\users\\mary\\source\\repos\\edp_final project\\edp_final project\\edp_final project\\forms\\welcomeform.resx||{81828910-B8B3-4D2B-99A3-067027C180C1}",
+      "RelativeMoniker": "D:0:0:{EF1F9F14-3313-09F8-E60E-3A72CA13DEBE}|EDP_FINAL PROJECT\\EDP_FINAL PROJECT.csproj|solutionrelative:edp_final project\\forms\\welcomeform.resx||{81828910-B8B3-4D2B-99A3-067027C180C1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EF1F9F14-3313-09F8-E60E-3A72CA13DEBE}|EDP_FINAL PROJECT\\EDP_FINAL PROJECT.csproj|c:\\users\\mary\\source\\repos\\edp_final project\\edp_final project\\edp_final project\\forms\\welcomeform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EF1F9F14-3313-09F8-E60E-3A72CA13DEBE}|EDP_FINAL PROJECT\\EDP_FINAL PROJECT.csproj|solutionrelative:edp_final project\\forms\\welcomeform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EF1F9F14-3313-09F8-E60E-3A72CA13DEBE}|EDP_FINAL PROJECT\\EDP_FINAL PROJECT.csproj|c:\\users\\mary\\source\\repos\\edp_final project\\edp_final project\\edp_final project\\forms\\welcomeform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EF1F9F14-3313-09F8-E60E-3A72CA13DEBE}|EDP_FINAL PROJECT\\EDP_FINAL PROJECT.csproj|solutionrelative:edp_final project\\forms\\welcomeform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EF1F9F14-3313-09F8-E60E-3A72CA13DEBE}|EDP_FINAL PROJECT\\EDP_FINAL PROJECT.csproj|c:\\users\\mary\\source\\repos\\edp_final project\\edp_final project\\edp_final project\\forms\\logout.resx||{81828910-B8B3-4D2B-99A3-067027C180C1}",
+      "RelativeMoniker": "D:0:0:{EF1F9F14-3313-09F8-E60E-3A72CA13DEBE}|EDP_FINAL PROJECT\\EDP_FINAL PROJECT.csproj|solutionrelative:edp_final project\\forms\\logout.resx||{81828910-B8B3-4D2B-99A3-067027C180C1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EF1F9F14-3313-09F8-E60E-3A72CA13DEBE}|EDP_FINAL PROJECT\\EDP_FINAL PROJECT.csproj|c:\\users\\mary\\source\\repos\\edp_final project\\edp_final project\\edp_final project\\forms\\logout.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EF1F9F14-3313-09F8-E60E-3A72CA13DEBE}|EDP_FINAL PROJECT\\EDP_FINAL PROJECT.csproj|solutionrelative:edp_final project\\forms\\logout.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EF1F9F14-3313-09F8-E60E-3A72CA13DEBE}|EDP_FINAL PROJECT\\EDP_FINAL PROJECT.csproj|c:\\users\\mary\\source\\repos\\edp_final project\\edp_final project\\edp_final project\\forms\\logout.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EF1F9F14-3313-09F8-E60E-3A72CA13DEBE}|EDP_FINAL PROJECT\\EDP_FINAL PROJECT.csproj|solutionrelative:edp_final project\\forms\\logout.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EF1F9F14-3313-09F8-E60E-3A72CA13DEBE}|EDP_FINAL PROJECT\\EDP_FINAL PROJECT.csproj|c:\\users\\mary\\source\\repos\\edp_final project\\edp_final project\\edp_final project\\forms\\loginform.resx||{81828910-B8B3-4D2B-99A3-067027C180C1}",
+      "RelativeMoniker": "D:0:0:{EF1F9F14-3313-09F8-E60E-3A72CA13DEBE}|EDP_FINAL PROJECT\\EDP_FINAL PROJECT.csproj|solutionrelative:edp_final project\\forms\\loginform.resx||{81828910-B8B3-4D2B-99A3-067027C180C1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EF1F9F14-3313-09F8-E60E-3A72CA13DEBE}|EDP_FINAL PROJECT\\EDP_FINAL PROJECT.csproj|c:\\users\\mary\\source\\repos\\edp_final project\\edp_final project\\edp_final project\\forms\\loginform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EF1F9F14-3313-09F8-E60E-3A72CA13DEBE}|EDP_FINAL PROJECT\\EDP_FINAL PROJECT.csproj|solutionrelative:edp_final project\\forms\\loginform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EF1F9F14-3313-09F8-E60E-3A72CA13DEBE}|EDP_FINAL PROJECT\\EDP_FINAL PROJECT.csproj|c:\\users\\mary\\source\\repos\\edp_final project\\edp_final project\\edp_final project\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EF1F9F14-3313-09F8-E60E-3A72CA13DEBE}|EDP_FINAL PROJECT\\EDP_FINAL PROJECT.csproj|solutionrelative:edp_final project\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EF1F9F14-3313-09F8-E60E-3A72CA13DEBE}|EDP_FINAL PROJECT\\EDP_FINAL PROJECT.csproj|C:\\Users\\mary\\source\\repos\\EDP_FINAL PROJECT\\EDP_FINAL PROJECT\\edp_final project\\forms\\logout.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{EF1F9F14-3313-09F8-E60E-3A72CA13DEBE}|EDP_FINAL PROJECT\\EDP_FINAL PROJECT.csproj|solutionrelative:edp_final project\\forms\\logout.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EF1F9F14-3313-09F8-E60E-3A72CA13DEBE}|EDP_FINAL PROJECT\\EDP_FINAL PROJECT.csproj|c:\\users\\mary\\source\\repos\\edp_final project\\edp_final project\\edp_final project\\controls\\superadmin\\uc_studentacc.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EF1F9F14-3313-09F8-E60E-3A72CA13DEBE}|EDP_FINAL PROJECT\\EDP_FINAL PROJECT.csproj|solutionrelative:edp_final project\\controls\\superadmin\\uc_studentacc.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EF1F9F14-3313-09F8-E60E-3A72CA13DEBE}|EDP_FINAL PROJECT\\EDP_FINAL PROJECT.csproj|c:\\users\\mary\\source\\repos\\edp_final project\\edp_final project\\edp_final project\\controls\\shared\\uc_announcement.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EF1F9F14-3313-09F8-E60E-3A72CA13DEBE}|EDP_FINAL PROJECT\\EDP_FINAL PROJECT.csproj|solutionrelative:edp_final project\\controls\\shared\\uc_announcement.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EF1F9F14-3313-09F8-E60E-3A72CA13DEBE}|EDP_FINAL PROJECT\\EDP_FINAL PROJECT.csproj|c:\\users\\mary\\source\\repos\\edp_final project\\edp_final project\\edp_final project\\models\\announcementmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EF1F9F14-3313-09F8-E60E-3A72CA13DEBE}|EDP_FINAL PROJECT\\EDP_FINAL PROJECT.csproj|solutionrelative:edp_final project\\models\\announcementmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EF1F9F14-3313-09F8-E60E-3A72CA13DEBE}|EDP_FINAL PROJECT\\EDP_FINAL PROJECT.csproj|c:\\users\\mary\\source\\repos\\edp_final project\\edp_final project\\edp_final project\\dbconfig.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EF1F9F14-3313-09F8-E60E-3A72CA13DEBE}|EDP_FINAL PROJECT\\EDP_FINAL PROJECT.csproj|solutionrelative:edp_final project\\dbconfig.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EF1F9F14-3313-09F8-E60E-3A72CA13DEBE}|EDP_FINAL PROJECT\\EDP_FINAL PROJECT.csproj|c:\\users\\mary\\source\\repos\\edp_final project\\edp_final project\\edp_final project\\session\\session.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EF1F9F14-3313-09F8-E60E-3A72CA13DEBE}|EDP_FINAL PROJECT\\EDP_FINAL PROJECT.csproj|solutionrelative:edp_final project\\session\\session.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EF1F9F14-3313-09F8-E60E-3A72CA13DEBE}|EDP_FINAL PROJECT\\EDP_FINAL PROJECT.csproj|c:\\users\\mary\\source\\repos\\edp_final project\\edp_final project\\edp_final project\\controls\\superadmin\\uc_history.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EF1F9F14-3313-09F8-E60E-3A72CA13DEBE}|EDP_FINAL PROJECT\\EDP_FINAL PROJECT.csproj|solutionrelative:edp_final project\\controls\\superadmin\\uc_history.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EF1F9F14-3313-09F8-E60E-3A72CA13DEBE}|EDP_FINAL PROJECT\\EDP_FINAL PROJECT.csproj|c:\\users\\mary\\source\\repos\\edp_final project\\edp_final project\\edp_final project\\controls\\shared\\uc_calendar.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EF1F9F14-3313-09F8-E60E-3A72CA13DEBE}|EDP_FINAL PROJECT\\EDP_FINAL PROJECT.csproj|solutionrelative:edp_final project\\controls\\shared\\uc_calendar.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EF1F9F14-3313-09F8-E60E-3A72CA13DEBE}|EDP_FINAL PROJECT\\EDP_FINAL PROJECT.csproj|c:\\users\\mary\\source\\repos\\edp_final project\\edp_final project\\edp_final project\\controls\\shared\\uc_dashboard.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EF1F9F14-3313-09F8-E60E-3A72CA13DEBE}|EDP_FINAL PROJECT\\EDP_FINAL PROJECT.csproj|solutionrelative:edp_final project\\controls\\shared\\uc_dashboard.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "UC_AdminAcc.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\mary\\source\\repos\\EDP_FINAL PROJECT\\EDP_FINAL PROJECT\\EDP_FINAL PROJECT\\Controls\\SuperAdmin\\UC_AdminAcc.cs",
+              "RelativeDocumentMoniker": "EDP_FINAL PROJECT\\Controls\\SuperAdmin\\UC_AdminAcc.cs",
+              "ToolTip": "C:\\Users\\mary\\source\\repos\\EDP_FINAL PROJECT\\EDP_FINAL PROJECT\\EDP_FINAL PROJECT\\Controls\\SuperAdmin\\UC_AdminAcc.cs [Design]",
+              "RelativeToolTip": "EDP_FINAL PROJECT\\Controls\\SuperAdmin\\UC_AdminAcc.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-12T00:48:38.386Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "UC_AdminAcc.cs",
+              "DocumentMoniker": "C:\\Users\\mary\\source\\repos\\EDP_FINAL PROJECT\\EDP_FINAL PROJECT\\EDP_FINAL PROJECT\\Controls\\SuperAdmin\\UC_AdminAcc.cs",
+              "RelativeDocumentMoniker": "EDP_FINAL PROJECT\\Controls\\SuperAdmin\\UC_AdminAcc.cs",
+              "ToolTip": "C:\\Users\\mary\\source\\repos\\EDP_FINAL PROJECT\\EDP_FINAL PROJECT\\EDP_FINAL PROJECT\\Controls\\SuperAdmin\\UC_AdminAcc.cs",
+              "RelativeToolTip": "EDP_FINAL PROJECT\\Controls\\SuperAdmin\\UC_AdminAcc.cs",
+              "ViewState": "AgIAAMEAAAAAAAAAAIBJwNUAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-11T18:30:25.859Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "LogInForm.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\mary\\source\\repos\\EDP_FINAL PROJECT\\EDP_FINAL PROJECT\\EDP_FINAL PROJECT\\Forms\\LogInForm.cs",
+              "RelativeDocumentMoniker": "EDP_FINAL PROJECT\\Forms\\LogInForm.cs",
+              "ToolTip": "C:\\Users\\mary\\source\\repos\\EDP_FINAL PROJECT\\EDP_FINAL PROJECT\\EDP_FINAL PROJECT\\Forms\\LogInForm.cs [Design]",
+              "RelativeToolTip": "EDP_FINAL PROJECT\\Forms\\LogInForm.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-12T00:45:44.739Z",
+              "EditorCaption": " [Design]",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "WelcomeForm.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\mary\\source\\repos\\EDP_FINAL PROJECT\\EDP_FINAL PROJECT\\EDP_FINAL PROJECT\\Forms\\WelcomeForm.cs",
+              "RelativeDocumentMoniker": "EDP_FINAL PROJECT\\Forms\\WelcomeForm.cs",
+              "ToolTip": "C:\\Users\\mary\\source\\repos\\EDP_FINAL PROJECT\\EDP_FINAL PROJECT\\EDP_FINAL PROJECT\\Forms\\WelcomeForm.cs [Design]",
+              "RelativeToolTip": "EDP_FINAL PROJECT\\Forms\\WelcomeForm.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-12T00:46:23.481Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "LogInForm.cs",
+              "DocumentMoniker": "C:\\Users\\mary\\source\\repos\\EDP_FINAL PROJECT\\EDP_FINAL PROJECT\\EDP_FINAL PROJECT\\Forms\\LogInForm.cs",
+              "RelativeDocumentMoniker": "EDP_FINAL PROJECT\\Forms\\LogInForm.cs",
+              "ToolTip": "C:\\Users\\mary\\source\\repos\\EDP_FINAL PROJECT\\EDP_FINAL PROJECT\\EDP_FINAL PROJECT\\Forms\\LogInForm.cs",
+              "RelativeToolTip": "EDP_FINAL PROJECT\\Forms\\LogInForm.cs",
+              "ViewState": "AgIAAEUAAAAAAAAAAAAQwFYAAAA/AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-11T18:28:50.674Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "UC_Calendar.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\mary\\source\\repos\\EDP_FINAL PROJECT\\EDP_FINAL PROJECT\\EDP_FINAL PROJECT\\Controls\\Shared\\UC_Calendar.cs",
+              "RelativeDocumentMoniker": "EDP_FINAL PROJECT\\Controls\\Shared\\UC_Calendar.cs",
+              "ToolTip": "C:\\Users\\mary\\source\\repos\\EDP_FINAL PROJECT\\EDP_FINAL PROJECT\\EDP_FINAL PROJECT\\Controls\\Shared\\UC_Calendar.cs [Design]",
+              "RelativeToolTip": "EDP_FINAL PROJECT\\Controls\\Shared\\UC_Calendar.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-12T00:47:39.16Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "UC_StudentAcc.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\mary\\source\\repos\\EDP_FINAL PROJECT\\EDP_FINAL PROJECT\\EDP_FINAL PROJECT\\Controls\\SuperAdmin\\UC_StudentAcc.cs",
+              "RelativeDocumentMoniker": "EDP_FINAL PROJECT\\Controls\\SuperAdmin\\UC_StudentAcc.cs",
+              "ToolTip": "C:\\Users\\mary\\source\\repos\\EDP_FINAL PROJECT\\EDP_FINAL PROJECT\\EDP_FINAL PROJECT\\Controls\\SuperAdmin\\UC_StudentAcc.cs [Design]",
+              "RelativeToolTip": "EDP_FINAL PROJECT\\Controls\\SuperAdmin\\UC_StudentAcc.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-12T01:37:41.331Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "UC_Dashboard.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\mary\\source\\repos\\EDP_FINAL PROJECT\\EDP_FINAL PROJECT\\EDP_FINAL PROJECT\\Controls\\Shared\\UC_Dashboard.cs",
+              "RelativeDocumentMoniker": "EDP_FINAL PROJECT\\Controls\\Shared\\UC_Dashboard.cs",
+              "ToolTip": "C:\\Users\\mary\\source\\repos\\EDP_FINAL PROJECT\\EDP_FINAL PROJECT\\EDP_FINAL PROJECT\\Controls\\Shared\\UC_Dashboard.cs [Design]",
+              "RelativeToolTip": "EDP_FINAL PROJECT\\Controls\\Shared\\UC_Dashboard.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-12T01:57:48.951Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "UC_Announcement.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\mary\\source\\repos\\EDP_FINAL PROJECT\\EDP_FINAL PROJECT\\EDP_FINAL PROJECT\\Controls\\Shared\\UC_Announcement.cs",
+              "RelativeDocumentMoniker": "EDP_FINAL PROJECT\\Controls\\Shared\\UC_Announcement.cs",
+              "ToolTip": "C:\\Users\\mary\\source\\repos\\EDP_FINAL PROJECT\\EDP_FINAL PROJECT\\EDP_FINAL PROJECT\\Controls\\Shared\\UC_Announcement.cs [Design]",
+              "RelativeToolTip": "EDP_FINAL PROJECT\\Controls\\Shared\\UC_Announcement.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-12T00:47:01.705Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "UC_History.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\mary\\source\\repos\\EDP_FINAL PROJECT\\EDP_FINAL PROJECT\\EDP_FINAL PROJECT\\Controls\\SuperAdmin\\UC_History.cs",
+              "RelativeDocumentMoniker": "EDP_FINAL PROJECT\\Controls\\SuperAdmin\\UC_History.cs",
+              "ToolTip": "C:\\Users\\mary\\source\\repos\\EDP_FINAL PROJECT\\EDP_FINAL PROJECT\\EDP_FINAL PROJECT\\Controls\\SuperAdmin\\UC_History.cs [Design]",
+              "RelativeToolTip": "EDP_FINAL PROJECT\\Controls\\SuperAdmin\\UC_History.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-12T00:49:31.026Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "HistoryLog.cs",
+              "DocumentMoniker": "C:\\Users\\mary\\source\\repos\\EDP_FINAL PROJECT\\EDP_FINAL PROJECT\\EDP_FINAL PROJECT\\Models\\HistoryLog.cs",
+              "RelativeDocumentMoniker": "EDP_FINAL PROJECT\\Models\\HistoryLog.cs",
+              "ToolTip": "C:\\Users\\mary\\source\\repos\\EDP_FINAL PROJECT\\EDP_FINAL PROJECT\\EDP_FINAL PROJECT\\Models\\HistoryLog.cs",
+              "RelativeToolTip": "EDP_FINAL PROJECT\\Models\\HistoryLog.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAABAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-11T18:25:20.391Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "WelcomeForm.resx",
+              "DocumentMoniker": "C:\\Users\\mary\\source\\repos\\EDP_FINAL PROJECT\\EDP_FINAL PROJECT\\EDP_FINAL PROJECT\\Forms\\WelcomeForm.resx",
+              "RelativeDocumentMoniker": "EDP_FINAL PROJECT\\Forms\\WelcomeForm.resx",
+              "ToolTip": "C:\\Users\\mary\\source\\repos\\EDP_FINAL PROJECT\\EDP_FINAL PROJECT\\EDP_FINAL PROJECT\\Forms\\WelcomeForm.resx",
+              "RelativeToolTip": "EDP_FINAL PROJECT\\Forms\\WelcomeForm.resx",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001005|",
+              "WhenOpened": "2026-12-12T01:56:28.791Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "WelcomeForm.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\mary\\source\\repos\\EDP_FINAL PROJECT\\EDP_FINAL PROJECT\\EDP_FINAL PROJECT\\Forms\\WelcomeForm.Designer.cs",
+              "RelativeDocumentMoniker": "EDP_FINAL PROJECT\\Forms\\WelcomeForm.Designer.cs",
+              "ToolTip": "C:\\Users\\mary\\source\\repos\\EDP_FINAL PROJECT\\EDP_FINAL PROJECT\\EDP_FINAL PROJECT\\Forms\\WelcomeForm.Designer.cs",
+              "RelativeToolTip": "EDP_FINAL PROJECT\\Forms\\WelcomeForm.Designer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAxwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-12T01:56:28.644Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "LogOut.resx",
+              "DocumentMoniker": "C:\\Users\\mary\\source\\repos\\EDP_FINAL PROJECT\\EDP_FINAL PROJECT\\EDP_FINAL PROJECT\\Forms\\LogOut.resx",
+              "RelativeDocumentMoniker": "EDP_FINAL PROJECT\\Forms\\LogOut.resx",
+              "ToolTip": "C:\\Users\\mary\\source\\repos\\EDP_FINAL PROJECT\\EDP_FINAL PROJECT\\EDP_FINAL PROJECT\\Forms\\LogOut.resx",
+              "RelativeToolTip": "EDP_FINAL PROJECT\\Forms\\LogOut.resx",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001005|",
+              "WhenOpened": "2026-12-12T01:56:28.397Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "LogInForm.resx",
+              "DocumentMoniker": "C:\\Users\\mary\\source\\repos\\EDP_FINAL PROJECT\\EDP_FINAL PROJECT\\EDP_FINAL PROJECT\\Forms\\LogInForm.resx",
+              "RelativeDocumentMoniker": "EDP_FINAL PROJECT\\Forms\\LogInForm.resx",
+              "ToolTip": "C:\\Users\\mary\\source\\repos\\EDP_FINAL PROJECT\\EDP_FINAL PROJECT\\EDP_FINAL PROJECT\\Forms\\LogInForm.resx",
+              "RelativeToolTip": "EDP_FINAL PROJECT\\Forms\\LogInForm.resx",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001005|",
+              "WhenOpened": "2026-12-12T01:56:27.95Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "LogInForm.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\mary\\source\\repos\\EDP_FINAL PROJECT\\EDP_FINAL PROJECT\\EDP_FINAL PROJECT\\Forms\\LogInForm.Designer.cs",
+              "RelativeDocumentMoniker": "EDP_FINAL PROJECT\\Forms\\LogInForm.Designer.cs",
+              "ToolTip": "C:\\Users\\mary\\source\\repos\\EDP_FINAL PROJECT\\EDP_FINAL PROJECT\\EDP_FINAL PROJECT\\Forms\\LogInForm.Designer.cs",
+              "RelativeToolTip": "EDP_FINAL PROJECT\\Forms\\LogInForm.Designer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAxwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-12T01:56:27.663Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "LogOut.cs",
+              "DocumentMoniker": "C:\\Users\\mary\\source\\repos\\EDP_FINAL PROJECT\\EDP_FINAL PROJECT\\EDP_FINAL PROJECT\\Forms\\LogOut.cs",
+              "RelativeDocumentMoniker": "EDP_FINAL PROJECT\\Forms\\LogOut.cs",
+              "ToolTip": "C:\\Users\\mary\\source\\repos\\EDP_FINAL PROJECT\\EDP_FINAL PROJECT\\EDP_FINAL PROJECT\\Forms\\LogOut.cs",
+              "RelativeToolTip": "EDP_FINAL PROJECT\\Forms\\LogOut.cs",
+              "ViewState": "AgIAAAIAAAAAAAAAAADwvyAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-11T18:28:31.014Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Events.cs",
+              "DocumentMoniker": "C:\\Users\\mary\\source\\repos\\EDP_FINAL PROJECT\\EDP_FINAL PROJECT\\EDP_FINAL PROJECT\\Models\\Events.cs",
+              "RelativeDocumentMoniker": "EDP_FINAL PROJECT\\Models\\Events.cs",
+              "ToolTip": "C:\\Users\\mary\\source\\repos\\EDP_FINAL PROJECT\\EDP_FINAL PROJECT\\EDP_FINAL PROJECT\\Models\\Events.cs",
+              "RelativeToolTip": "EDP_FINAL PROJECT\\Models\\Events.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-11T18:26:02.981Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "UC_StudentAcc.cs",
+              "DocumentMoniker": "C:\\Users\\mary\\source\\repos\\EDP_FINAL PROJECT\\EDP_FINAL PROJECT\\EDP_FINAL PROJECT\\Controls\\SuperAdmin\\UC_StudentAcc.cs",
+              "RelativeDocumentMoniker": "EDP_FINAL PROJECT\\Controls\\SuperAdmin\\UC_StudentAcc.cs",
+              "ToolTip": "C:\\Users\\mary\\source\\repos\\EDP_FINAL PROJECT\\EDP_FINAL PROJECT\\EDP_FINAL PROJECT\\Controls\\SuperAdmin\\UC_StudentAcc.cs",
+              "RelativeToolTip": "EDP_FINAL PROJECT\\Controls\\SuperAdmin\\UC_StudentAcc.cs",
+              "ViewState": "AgIAAEIBAAAAAAAAAAA4wFUBAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-11T18:29:06.589Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "WelcomeForm.cs",
+              "DocumentMoniker": "C:\\Users\\mary\\source\\repos\\EDP_FINAL PROJECT\\EDP_FINAL PROJECT\\EDP_FINAL PROJECT\\Forms\\WelcomeForm.cs",
+              "RelativeDocumentMoniker": "EDP_FINAL PROJECT\\Forms\\WelcomeForm.cs",
+              "ToolTip": "C:\\Users\\mary\\source\\repos\\EDP_FINAL PROJECT\\EDP_FINAL PROJECT\\EDP_FINAL PROJECT\\Forms\\WelcomeForm.cs",
+              "RelativeToolTip": "EDP_FINAL PROJECT\\Forms\\WelcomeForm.cs",
+              "ViewState": "AgIAABQAAAAAAAAAAIBQwH0AAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-11T18:28:12.278Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "LogOut.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\mary\\source\\repos\\EDP_FINAL PROJECT\\EDP_FINAL PROJECT\\EDP_FINAL PROJECT\\Forms\\LogOut.Designer.cs",
+              "RelativeDocumentMoniker": "EDP_FINAL PROJECT\\Forms\\LogOut.Designer.cs",
+              "ToolTip": "C:\\Users\\mary\\source\\repos\\EDP_FINAL PROJECT\\EDP_FINAL PROJECT\\EDP_FINAL PROJECT\\Forms\\LogOut.Designer.cs",
+              "RelativeToolTip": "EDP_FINAL PROJECT\\Forms\\LogOut.Designer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-12T00:46:10.986Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "LogOut.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\mary\\source\\repos\\EDP_FINAL PROJECT\\EDP_FINAL PROJECT\\EDP_FINAL PROJECT\\Forms\\LogOut.cs",
+              "RelativeDocumentMoniker": "EDP_FINAL PROJECT\\Forms\\LogOut.cs",
+              "ToolTip": "C:\\Users\\mary\\source\\repos\\EDP_FINAL PROJECT\\EDP_FINAL PROJECT\\EDP_FINAL PROJECT\\Forms\\LogOut.cs [Design]",
+              "RelativeToolTip": "EDP_FINAL PROJECT\\Forms\\LogOut.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-12T00:46:13.157Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\mary\\source\\repos\\EDP_FINAL PROJECT\\EDP_FINAL PROJECT\\EDP_FINAL PROJECT\\Program.cs",
+              "RelativeDocumentMoniker": "EDP_FINAL PROJECT\\Program.cs",
+              "ToolTip": "C:\\Users\\mary\\source\\repos\\EDP_FINAL PROJECT\\EDP_FINAL PROJECT\\EDP_FINAL PROJECT\\Program.cs",
+              "RelativeToolTip": "EDP_FINAL PROJECT\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-11T19:18:24.665Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "UC_Announcement.cs",
+              "DocumentMoniker": "C:\\Users\\mary\\source\\repos\\EDP_FINAL PROJECT\\EDP_FINAL PROJECT\\EDP_FINAL PROJECT\\Controls\\Shared\\UC_Announcement.cs",
+              "RelativeDocumentMoniker": "EDP_FINAL PROJECT\\Controls\\Shared\\UC_Announcement.cs",
+              "ToolTip": "C:\\Users\\mary\\source\\repos\\EDP_FINAL PROJECT\\EDP_FINAL PROJECT\\EDP_FINAL PROJECT\\Controls\\Shared\\UC_Announcement.cs",
+              "RelativeToolTip": "EDP_FINAL PROJECT\\Controls\\Shared\\UC_Announcement.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwA4AAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-11T18:33:18.003Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "Session.cs",
+              "DocumentMoniker": "C:\\Users\\mary\\source\\repos\\EDP_FINAL PROJECT\\EDP_FINAL PROJECT\\EDP_FINAL PROJECT\\Session\\Session.cs",
+              "RelativeDocumentMoniker": "EDP_FINAL PROJECT\\Session\\Session.cs",
+              "ToolTip": "C:\\Users\\mary\\source\\repos\\EDP_FINAL PROJECT\\EDP_FINAL PROJECT\\EDP_FINAL PROJECT\\Session\\Session.cs",
+              "RelativeToolTip": "EDP_FINAL PROJECT\\Session\\Session.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-11T18:25:08.661Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "DbConfig.cs",
+              "DocumentMoniker": "C:\\Users\\mary\\source\\repos\\EDP_FINAL PROJECT\\EDP_FINAL PROJECT\\EDP_FINAL PROJECT\\DbConfig.cs",
+              "RelativeDocumentMoniker": "EDP_FINAL PROJECT\\DbConfig.cs",
+              "ToolTip": "C:\\Users\\mary\\source\\repos\\EDP_FINAL PROJECT\\EDP_FINAL PROJECT\\EDP_FINAL PROJECT\\DbConfig.cs",
+              "RelativeToolTip": "EDP_FINAL PROJECT\\DbConfig.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-11T18:56:17.235Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "AnnouncementModel.cs",
+              "DocumentMoniker": "C:\\Users\\mary\\source\\repos\\EDP_FINAL PROJECT\\EDP_FINAL PROJECT\\EDP_FINAL PROJECT\\Models\\AnnouncementModel.cs",
+              "RelativeDocumentMoniker": "EDP_FINAL PROJECT\\Models\\AnnouncementModel.cs",
+              "ToolTip": "C:\\Users\\mary\\source\\repos\\EDP_FINAL PROJECT\\EDP_FINAL PROJECT\\EDP_FINAL PROJECT\\Models\\AnnouncementModel.cs",
+              "RelativeToolTip": "EDP_FINAL PROJECT\\Models\\AnnouncementModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-11T18:28:04.621Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "UC_History.cs",
+              "DocumentMoniker": "C:\\Users\\mary\\source\\repos\\EDP_FINAL PROJECT\\EDP_FINAL PROJECT\\EDP_FINAL PROJECT\\Controls\\SuperAdmin\\UC_History.cs",
+              "RelativeDocumentMoniker": "EDP_FINAL PROJECT\\Controls\\SuperAdmin\\UC_History.cs",
+              "ToolTip": "C:\\Users\\mary\\source\\repos\\EDP_FINAL PROJECT\\EDP_FINAL PROJECT\\EDP_FINAL PROJECT\\Controls\\SuperAdmin\\UC_History.cs",
+              "RelativeToolTip": "EDP_FINAL PROJECT\\Controls\\SuperAdmin\\UC_History.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-11T18:30:16.233Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "UC_Calendar.cs",
+              "DocumentMoniker": "C:\\Users\\mary\\source\\repos\\EDP_FINAL PROJECT\\EDP_FINAL PROJECT\\EDP_FINAL PROJECT\\Controls\\Shared\\UC_Calendar.cs",
+              "RelativeDocumentMoniker": "EDP_FINAL PROJECT\\Controls\\Shared\\UC_Calendar.cs",
+              "ToolTip": "C:\\Users\\mary\\source\\repos\\EDP_FINAL PROJECT\\EDP_FINAL PROJECT\\EDP_FINAL PROJECT\\Controls\\Shared\\UC_Calendar.cs",
+              "RelativeToolTip": "EDP_FINAL PROJECT\\Controls\\Shared\\UC_Calendar.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-11T18:32:00.983Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "UC_Dashboard.cs",
+              "DocumentMoniker": "C:\\Users\\mary\\source\\repos\\EDP_FINAL PROJECT\\EDP_FINAL PROJECT\\EDP_FINAL PROJECT\\Controls\\Shared\\UC_Dashboard.cs",
+              "RelativeDocumentMoniker": "EDP_FINAL PROJECT\\Controls\\Shared\\UC_Dashboard.cs",
+              "ToolTip": "C:\\Users\\mary\\source\\repos\\EDP_FINAL PROJECT\\EDP_FINAL PROJECT\\EDP_FINAL PROJECT\\Controls\\Shared\\UC_Dashboard.cs",
+              "RelativeToolTip": "EDP_FINAL PROJECT\\Controls\\Shared\\UC_Dashboard.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-11T18:31:29.633Z",
+              "OwnerCaption": "%2"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
